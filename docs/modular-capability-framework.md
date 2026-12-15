@@ -18,3 +18,19 @@ Engineering objectives include declared interfaces, explicit permissions, compat
 **Status:** Planned expansion, subject to implementation and validation.
 
 [Architecture](../ARCHITECTURE.md) · [Security](../SECURITY.md)
+
+## Candidate capability contract
+
+A capability should describe its identity, version, supported request types, inputs, outputs, dependencies, requested authority and failure behavior. Compatibility should be evaluated before enablement.
+
+## Lifecycle and failure handling
+
+- Validate interfaces and failure behavior in isolation.
+- Review requested access against actual task requirements.
+- Keep activation distinct from authorization of an individual action.
+- Observe outcomes and surface incompatible versions.
+- Support disablement and a defined recovery path.
+
+This is a design direction, not a published SDK or implementation specification.
+
+[Engineering standards](engineering-standards.md)

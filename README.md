@@ -9,6 +9,18 @@ JADE (Just Another Digital Entity) is an independent AI systems engineering proj
 
 Rather than operating solely as a conversational application, JADE aims to integrate with the host through well-defined interfaces, providing a foundation for contextual assistance, system diagnostics and extensible capabilities while preserving owner control.
 
+## Engineering problem
+
+JADE explores how intelligence can become an observable, governed part of a Linux workstation. A model may propose an action, but a separate authority boundary determines whether the action is permitted. A native interface communicates the result without acquiring execution authority merely by presenting a control.
+
+| Challenge | Engineering direction |
+| --- | --- |
+| Limited host context | Structured observations with freshness and provenance |
+| Probabilistic model output | Separation of reasoning and authorized execution |
+| Integration complexity | Scoped capabilities and explicit contracts |
+| Resource contention | Workload-aware inference and measured resource budgets |
+| Operational regressions | Stable baselines and repeatable validation |
+
 ## System components
 
 | Component | Engineering purpose |
@@ -19,6 +31,13 @@ Rather than operating solely as a conversational application, JADE aims to integ
 | [System Intelligence](docs/linux-integration.md) | Hardware awareness, telemetry and diagnostics |
 | [Modular Capability Framework](docs/modular-capability-framework.md) | Extensible, isolated and controlled integrations |
 | [Performance Validation Framework](docs/performance-validation.md) | Measurement, regression detection and resource efficiency |
+
+## Additional technical documentation
+
+- [Inference Architecture](docs/inference-architecture.md): local-first reasoning and provider abstraction.
+- [Diagnostics and Recovery](docs/diagnostics-and-recovery.md): evidence-driven system troubleshooting.
+- [Data Governance](docs/data-governance.md): data minimization, provenance and retention.
+- [Engineering Standards](docs/engineering-standards.md): review, testing and publication requirements.
 
 ## Architecture at a glance
 

@@ -13,3 +13,9 @@ The roadmap is dependency-driven. Dates are not commitments; progression depends
 Interface modernization is prioritized after runtime qualification. Further phases may be refined as engineering evidence becomes available.
 
 See [capability status](CAPABILITIES.md) and [qualification](docs/runtime-qualification.md).
+
+## Cross-cutting work
+
+Inference resource management, data governance, interface accessibility and regression evaluation should be considered across stages rather than postponed until release. Advancement depends on maturity of dependencies and acceptance evidence.
+
+See [engineering standards](docs/engineering-standards.md). No release dates are committed.
